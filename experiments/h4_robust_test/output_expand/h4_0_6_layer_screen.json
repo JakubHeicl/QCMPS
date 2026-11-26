@@ -1,0 +1,132 @@
+[
+  {
+    "name": "physical-bond-1 between connector and final star",
+    "position": 2,
+    "n_parameters": 48,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.0007098706967723344,
+    "gradient_rms": 0.00010246100946783363,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0,
+    "short_optimization_energy": -2.2288017967026263,
+    "short_optimization_improvement": 1.78036532183512e-07,
+    "short_optimization_nfev": 150
+  },
+  {
+    "name": "physical-bond-2 between first star and connector",
+    "position": 1,
+    "n_parameters": 48,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.0006342502627499608,
+    "gradient_rms": 9.15461399830702e-05,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0,
+    "short_optimization_energy": -2.228802301159827,
+    "short_optimization_improvement": 6.824937326399549e-07,
+    "short_optimization_nfev": 150
+  },
+  {
+    "name": "reverse star between first star and connector",
+    "position": 1,
+    "n_parameters": 96,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.000903279840133135,
+    "gradient_rms": 9.219061263620598e-05,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0,
+    "short_optimization_energy": -2.228801656914283,
+    "short_optimization_improvement": 3.8248188616307743e-08,
+    "short_optimization_nfev": 150
+  },
+  {
+    "name": "reverse star between connector and final star",
+    "position": 2,
+    "n_parameters": 96,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.000946878488808152,
+    "gradient_rms": 9.664038108323353e-05,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "forward star at end",
+    "position": 3,
+    "n_parameters": 96,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.001063287199855608,
+    "gradient_rms": 0.00010852129540328996,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "brick wall between connector and final star",
+    "position": 2,
+    "n_parameters": 96,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.000992753336283109,
+    "gradient_rms": 0.00010132246309746896,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "brick wall at end",
+    "position": 3,
+    "n_parameters": 96,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.0011226594552842385,
+    "gradient_rms": 0.00011458095084822052,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "bond connector at start",
+    "position": 0,
+    "n_parameters": 48,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.0007467403132633623,
+    "gradient_rms": 0.00010778268021933693,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "bond connector at end",
+    "position": 3,
+    "n_parameters": 48,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.000722804961228704,
+    "gradient_rms": 0.00010432790973424733,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "triangle order 02-01-12 in middle",
+    "position": 2,
+    "n_parameters": 144,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.0011739768537466205,
+    "gradient_rms": 9.783140447888504e-05,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  },
+  {
+    "name": "triangle order 02-12-01 after first star",
+    "position": 1,
+    "n_parameters": 144,
+    "initial_energy": -2.228801618666094,
+    "gradient_norm": 0.0011391036676122283,
+    "gradient_rms": 9.492530563435236e-05,
+    "line_search_step": 0.0,
+    "line_search_energy": -2.228801618666094,
+    "line_search_improvement": 0.0
+  }
+]

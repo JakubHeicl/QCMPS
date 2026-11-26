@@ -1,0 +1,112 @@
+{
+  "beam_width": 2,
+  "screened": [
+    {
+      "base": "0-1",
+      "initializer": "identity",
+      "seed": 5100,
+      "base_energy": -2.2288225722657504,
+      "start_energy": -2.2288225722657504,
+      "screen_energy": -2.228834120427525,
+      "screen_nfev": 1093
+    },
+    {
+      "base": "0-1",
+      "initializer": "noise-0.005",
+      "seed": 5101,
+      "base_energy": -2.228822572265745,
+      "start_energy": -2.228199466422967,
+      "screen_energy": -2.2288276004003675,
+      "screen_nfev": 1197
+    },
+    {
+      "base": "0-6",
+      "initializer": "identity",
+      "seed": 5110,
+      "base_energy": -2.2288016186660995,
+      "start_energy": -2.2288016186660995,
+      "screen_energy": -2.2288022785821253,
+      "screen_nfev": 716
+    },
+    {
+      "base": "0-6",
+      "initializer": "noise-0.005",
+      "seed": 5111,
+      "base_energy": -2.228801618666094,
+      "start_energy": -2.2280979400301506,
+      "screen_energy": -2.22879226211965,
+      "screen_nfev": 1249
+    },
+    {
+      "base": "6-7",
+      "initializer": "identity",
+      "seed": 5120,
+      "base_energy": -2.22870459682402,
+      "start_energy": -2.22870459682402,
+      "screen_energy": -2.2287425412619504,
+      "screen_nfev": 1223
+    },
+    {
+      "base": "6-7",
+      "initializer": "noise-0.005",
+      "seed": 5121,
+      "base_energy": -2.228704596824014,
+      "start_energy": -2.228055452128503,
+      "screen_energy": -2.2287022259370195,
+      "screen_nfev": 1288
+    },
+    {
+      "base": "0-6",
+      "initializer": "noise-0.02",
+      "seed": 5112,
+      "base_energy": -2.228801618666094,
+      "start_energy": -2.224048131831757,
+      "screen_energy": -2.228682077415848,
+      "screen_nfev": 1275
+    },
+    {
+      "base": "0-1",
+      "initializer": "noise-0.02",
+      "seed": 5102,
+      "base_energy": -2.228822572265745,
+      "start_energy": -2.2251223963268387,
+      "screen_energy": -2.22864542282118,
+      "screen_nfev": 1327
+    },
+    {
+      "base": "6-7",
+      "initializer": "noise-0.02",
+      "seed": 5122,
+      "base_energy": -2.228704596824014,
+      "start_energy": -2.224232268037074,
+      "screen_energy": -2.2284928482766393,
+      "screen_nfev": 1301
+    }
+  ],
+  "relaxed": [
+    {
+      "base": "0-1",
+      "initializer": "identity",
+      "seed": 5100,
+      "base_energy": -2.2288225722657504,
+      "start_energy": -2.2288225722657504,
+      "screen_energy": -2.228834120427525,
+      "screen_nfev": 1093,
+      "relaxed_energy": -2.228860033124204,
+      "relax_nfev": 5064,
+      "energy_variance": 0.050273576675522236
+    },
+    {
+      "base": "0-1",
+      "initializer": "noise-0.005",
+      "seed": 5101,
+      "base_energy": -2.228822572265745,
+      "start_energy": -2.228199466422967,
+      "screen_energy": -2.2288276004003675,
+      "screen_nfev": 1197,
+      "relaxed_energy": -2.228849048691872,
+      "relax_nfev": 5125,
+      "energy_variance": 0.05028859957815257
+    }
+  ]
+}

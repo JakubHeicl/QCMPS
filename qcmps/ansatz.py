@@ -475,3 +475,5 @@ class GlobalQCMPS(Component):
         layer_stop = layer_start + layer_sizes[layer_index]
         
         return [block * self.num_block_params + np.arange(layer_start, layer_stop) for block in range(self.n_phys_qubits)]
+    
+    
