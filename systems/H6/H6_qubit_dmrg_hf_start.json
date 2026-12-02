@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-12-02T17:18:28.220835+00:00",
+  "method": "Block2 qubit MPS, two-site sweeps and one-site refinement",
+  "bond_dimension": 2,
+  "site_order": "QCMPS physical qubits 0..11, interleaved alpha/beta",
+  "fcidump_sha256": "830425699bc7ce10e485b2e2d07420b66cedbceda57b62b5a24a1d4fdad3ad4f",
+  "penalty_strength": 1.0,
+  "sector_constraint": "none; objective uses penalties but does not enforce exact symmetries",
+  "restarts": 0,
+  "sweeps": 60,
+  "refine_sweeps": 80,
+  "results": [
+    {
+      "target": "hamiltonian",
+      "seed": "hf",
+      "energy": -2.3976997423109068,
+      "objective": -2.204186323095924,
+      "penalty": 0.19351341921498608,
+      "particle_number": 6.000000000001104,
+      "particle_number_variance": 1.0302869668521453e-12,
+      "alpha": 3.000000000000195,
+      "beta": 3.000000000000908,
+      "spin_squared": 0.19351341921207263
+    },
+    {
+      "target": "objective",
+      "seed": "hf",
+      "energy": -2.3741244720756107,
+      "objective": -2.3714623169724693,
+      "penalty": 0.002662155103140941,
+      "particle_number": 6.000000000000008,
+      "particle_number_variance": -7.105427357601002e-15,
+      "alpha": 3.000000000000007,
+      "beta": 3.000000000000001,
+      "spin_squared": 0.002662155103136055
+    }
+  ]
+}

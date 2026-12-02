@@ -1,0 +1,39 @@
+HF Total energy: -2.368421284283
+Initial energy: -2.368421284283
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283, Relative change: 0.000e+00, Accepted: 0/12
+[Optimizer] Convergence reached after 1 sweeps.
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283, Relative change: 0.000e+00, Accepted: 0/12
+[Optimizer] Convergence reached after 1 sweeps.
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.2 + ((N_b - 3)**2)*0.2 + (S**2)*0.2: -2.368421284283, Relative change: 0.000e+00
+[Optimizer] Convergence reached after 1 sweeps. Relative change: 0.00e+00
+Total energy: -2.368421284283
+Total energy variance: 0.184256716783
+Particle number: 6.000000000000
+Particle number variance: 0.000000000000
+Alpha particle number: 3.000000000000
+Beta particle number: 3.000000000000
+Spin squared: 0.000000000000

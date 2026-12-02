@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json
 from .layers import LayerType
-from .gates import DoubleExcitationGate
+from .gates import DoubleExcitationGate, Gate
 from .utils import todo
 
 import numpy as np
@@ -81,6 +81,9 @@ class Component(ABC, QuantumCircuit):
                 self.parameters_symbols = None
                 self.parameters_values = None
                 
+    def get_gates(self) -> tuple[list[Gate], list[int], list[list[int]]]:
+        raise NotImplementedError("This component does not support gate extraction.")
+                
     @staticmethod
     def from_fixed_circuit(circuit: QuantumCircuit) -> Component:
         
@@ -111,7 +114,29 @@ class Ansatz(QuantumCircuit):
         self.component_qubits.append(qubits)
         
         self.compose(component, qubits=qubits, inplace=True)
+    
+    def component_gates(self, component: Component) -> tuple[list[Gate], list[int], list[list[int]]]:
         
+        component_index = next((i for i, current_component in enumerate(self.components) if current_component is component), None)  
+        
+        if component_index is None:
+            raise ValueError("The specified component is not part of the ansatz.")
+        
+        instruction_offset = sum(len(item.data) for item in self.components[:component_index])
+        
+        try:
+            gates, local_indices, local_qubits = component.get_gates()
+        except NotImplementedError:
+            raise ValueError("The specified component does not support gate extraction.")
+        
+        indices = [index + instruction_offset for index in local_indices]
+        
+        component_qubits = self.component_qubits[component_index]
+        
+        ansatz_qubits = [[component_qubits[q] for q in gate_qubits] for gate_qubits in local_qubits]
+        
+        return gates, indices, ansatz_qubits
+
     def rebuild(self) -> None:
         self.clear()
         
@@ -331,6 +356,13 @@ class HFPreset(Component):
         
         for qubit in occupied_indices:
             self.x(qubit)
+            
+class HadamardPreset(Component):
+    def __init__(self, n_qubits):
+        super().__init__(n_qubits, 0, "HadamardPreset")
+        
+        for qubit in range(n_qubits):
+            self.h(qubit)
 
 class DoubleExcitation(Component):
     def __init__(self, n_qubits: int, occupied: list[int]):
@@ -380,6 +412,7 @@ class GlobalQCMPS(Component):
             
     def build_blocks(self) -> None:
         
+        self.gates: list[Gate] = []
         self.blocks = []
         
         index = 0
@@ -392,9 +425,12 @@ class GlobalQCMPS(Component):
                 
                 n_params = layer_type.n_parameters(self.block_entries)
                 
-                block.compose(layer_type.build(self.block_entries, self.parameters_symbols[index:index + n_params]), inplace=True)
+                layer_circuit, gates = layer_type.build(self.block_entries, self.parameters_symbols[index:index + n_params])
+                
+                block.compose(layer_circuit, inplace=True)
                 index += n_params
-            
+                self.gates.extend(gates)
+
             self.blocks.append(block)
             
     def build_circuit(self) -> None:
@@ -448,6 +484,10 @@ class GlobalQCMPS(Component):
         self.build_circuit()
         
     def block_parameter_groups(self) -> list[np.ndarray]:
+        """
+        Returns a list of indices corresponding to the parameters of each block in the ansatz.
+        Each entry in the list corresponds to a block, and contains the indices of the parameters for that block.
+        """
         
         offset = 0
         parameter_groups = []
@@ -460,6 +500,10 @@ class GlobalQCMPS(Component):
         return parameter_groups
     
     def layer_parameter_groups(self, layer_index: int) -> list[np.ndarray]:
+        """
+        Returns a list of indices corresponding to the parameters of the specified layer across all blocks. 
+        Each entry in the list corresponds to a block, and contains the indices of the parameters for that layer within that block.
+        """
         
         n_layers = len(self.layer_types)
         
@@ -476,4 +520,57 @@ class GlobalQCMPS(Component):
         
         return [block * self.num_block_params + np.arange(layer_start, layer_stop) for block in range(self.n_phys_qubits)]
     
-    
+    def get_gates(self) -> tuple[list[Gate], list[int], list[list[int]]]:
+        
+        instructions = [(index, instruction) for index, instruction in enumerate(self.data) if instruction.operation.name != "swap"]
+        
+        indices = [index for index, _ in instructions]
+        instructions = [instruction for _, instruction in instructions]
+        
+        if len(instructions) != len(self.gates):
+            raise ValueError("Mismatch between the number of gates in the ansatz and the number of gate instructions in the circuit.")
+        
+        qubits = []
+        
+        for instruction in instructions:
+            qubits.append([self.find_bit(qubit).index for qubit in instruction.qubits])
+        
+        return self.gates, indices, qubits
+
+    def gate_parameters(self, gate: Gate) -> np.ndarray:
+        """
+        Returns the current parameter values for the specified gate in the ansatz.
+        """
+
+        gate_index = next((i for i, current_gate in enumerate(self.gates) if current_gate is gate), None)
+        
+        if gate_index is None:
+            raise ValueError("The specified gate is not part of the ansatz.")
+        
+        index = 0
+        
+        for other_gate in self.gates[:gate_index]:
+            index += other_gate.n_parameters()
+            
+        return self.parameters_values[index:index + gate.n_parameters()].copy()
+
+    def update_gate_parameters(self, gate: Gate, values: np.ndarray) -> None:
+        """Update one current gate without changing the remaining parameters."""
+        
+        values = np.asarray(values, dtype=float)
+        
+        if values.shape != (gate.n_parameters(),):
+            raise ValueError(f"Expected {gate.n_parameters()} gate parameters.")
+        
+        offset = 0
+        for current_gate in self.gates:
+            if current_gate is gate:
+                parameters = self.current_parameters()
+                parameters[offset:offset + gate.n_parameters()] = values
+                self.update_parameters(parameters)
+                return
+            
+            offset += current_gate.n_parameters()
+            
+        raise ValueError("The specified gate is not part of the ansatz.")
+        

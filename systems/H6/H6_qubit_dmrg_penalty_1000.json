@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-02T17:19:44.454669+00:00",
+  "method": "Block2 qubit MPS, two-site sweeps and one-site refinement",
+  "bond_dimension": 2,
+  "site_order": "QCMPS physical qubits 0..11, interleaved alpha/beta",
+  "fcidump_sha256": "830425699bc7ce10e485b2e2d07420b66cedbceda57b62b5a24a1d4fdad3ad4f",
+  "penalty_strength": 1000.0,
+  "sector_constraint": "none; objective uses penalties but does not enforce exact symmetries",
+  "restarts": 2,
+  "sweeps": 60,
+  "refine_sweeps": 80,
+  "results": [
+    {
+      "target": "hamiltonian",
+      "seed": 0,
+      "energy": -2.7556196433980085,
+      "objective": 22726.666292891132,
+      "penalty": 22.729421912534526,
+      "particle_number": 6.000000000000008,
+      "particle_number_variance": -4.263256414560601e-14,
+      "alpha": 5.504702221263243,
+      "beta": 0.49529777873676506,
+      "spin_squared": 9.273533217200267
+    },
+    {
+      "target": "hamiltonian",
+      "seed": 1,
+      "energy": -2.7556196433985387,
+      "objective": 28720.87101344584,
+      "penalty": 28.723626633089236,
+      "particle_number": 5.999999999999991,
+      "particle_number_variance": 8.526512829121202e-14,
+      "alpha": 0.08086314342605191,
+      "beta": 5.91913685657394,
+      "spin_squared": 11.521359987408534
+    },
+    {
+      "target": "hamiltonian",
+      "seed": "hf",
+      "energy": -2.3976997423109068,
+      "objective": 191.11571947267498,
+      "penalty": 0.19351341921498608,
+      "particle_number": 6.000000000001104,
+      "particle_number_variance": 1.0302869668521453e-12,
+      "alpha": 3.000000000000195,
+      "beta": 3.000000000000908,
+      "spin_squared": 0.19351341921207263
+    },
+    {
+      "target": "objective",
+      "seed": 0,
+      "energy": -1.9035515649510137,
+      "objective": -1.9035507949819022,
+      "penalty": 7.699698922799116e-10,
+      "particle_number": 6.0000000000000036,
+      "particle_number_variance": -2.842170943040401e-14,
+      "alpha": 3.000000000000001,
+      "beta": 3.000000000000001,
+      "spin_squared": 7.699696152264066e-10
+    },
+    {
+      "target": "objective",
+      "seed": 1,
+      "energy": -1.934458417929742,
+      "objective": -1.9344584179301278,
+      "penalty": 8.080754915289272e-16,
+      "particle_number": 5.999999999999996,
+      "particle_number_variance": 2.1316282072803006e-14,
+      "alpha": 2.999999999999998,
+      "beta": 2.999999999999998,
+      "spin_squared": 4.040377457644636e-16
+    },
+    {
+      "target": "objective",
+      "seed": "hf",
+      "energy": -2.36842822124959,
+      "objective": -2.368424753008185,
+      "penalty": 3.468241693838081e-09,
+      "particle_number": 5.999999999999999,
+      "particle_number_variance": 0.0,
+      "alpha": 2.9999999999999996,
+      "beta": 2.9999999999999996,
+      "spin_squared": 3.468241693838081e-09
+    }
+  ]
+}

@@ -1,0 +1,960 @@
+HF Total energy: -2.368421284283
+Initial energy: -1.438151817943
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.251952634258, Relative change: 1.300e-02, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.266631116974, Relative change: 1.172e-02, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.280097278966, Relative change: 1.063e-02, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.292500446069, Relative change: 9.689e-03, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.303969750518, Relative change: 8.874e-03, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.314617137078, Relative change: 8.165e-03, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.324539895865, Relative change: 7.548e-03, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.333822797971, Relative change: 7.008e-03, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.342539898102, Relative change: 6.535e-03, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.350756058216, Relative change: 6.120e-03, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.358528237341, Relative change: 5.754e-03, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.365906585313, Relative change: 5.431e-03, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.372935371935, Relative change: 5.146e-03, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.379653777826, Relative change: 4.893e-03, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.386096568861, Relative change: 4.670e-03, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.392294672485, Relative change: 4.472e-03, Accepted: 12/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.398275671169, Relative change: 4.296e-03, Accepted: 12/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.404064225764, Relative change: 4.140e-03, Accepted: 12/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.409682439439, Relative change: 4.001e-03, Accepted: 12/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.415150171144, Relative change: 3.879e-03, Accepted: 12/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.420485306124, Relative change: 3.770e-03, Accepted: 12/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.425703989777, Relative change: 3.674e-03, Accepted: 12/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.430820830197, Relative change: 3.589e-03, Accepted: 12/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.435849073852, Relative change: 3.514e-03, Accepted: 12/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.440800758210, Relative change: 3.449e-03, Accepted: 12/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.445686844491, Relative change: 3.391e-03, Accepted: 12/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.450517333275, Relative change: 3.341e-03, Accepted: 12/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.455301365256, Relative change: 3.298e-03, Accepted: 12/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.460047309108, Relative change: 3.261e-03, Accepted: 12/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.464762838132, Relative change: 3.230e-03, Accepted: 12/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.469454997104, Relative change: 3.203e-03, Accepted: 12/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.474130260564, Relative change: 3.182e-03, Accepted: 12/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.478794583573, Relative change: 3.164e-03, Accepted: 12/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.483453445864, Relative change: 3.150e-03, Accepted: 12/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.488111890165, Relative change: 3.140e-03, Accepted: 12/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.492774555374, Relative change: 3.133e-03, Accepted: 12/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.497445705187, Relative change: 3.129e-03, Accepted: 12/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.502129252702, Relative change: 3.128e-03, Accepted: 12/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.506828781471, Relative change: 3.129e-03, Accepted: 12/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.511547563412, Relative change: 3.132e-03, Accepted: 12/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.516288573948, Relative change: 3.137e-03, Accepted: 12/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.521054504728, Relative change: 3.143e-03, Accepted: 12/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.525847774236, Relative change: 3.151e-03, Accepted: 12/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.530670536565, Relative change: 3.161e-03, Accepted: 12/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.535524688642, Relative change: 3.171e-03, Accepted: 12/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.540411876142, Relative change: 3.183e-03, Accepted: 12/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.545333498329, Relative change: 3.195e-03, Accepted: 12/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.550290712056, Relative change: 3.208e-03, Accepted: 12/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.555284435127, Relative change: 3.221e-03, Accepted: 12/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.560315349225, Relative change: 3.235e-03, Accepted: 12/12
+Total energy: -1.750036984143
+Total energy variance: 0.256184158259
+Particle number: 6.114541796546
+Particle number variance: 1.883523042024
+Alpha particle number: 3.185521762291
+Beta particle number: 2.929020034254
+Spin squared: 1.632792256882
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.635085507247
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.641948237232
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.677145294163
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.725358508289
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.730475944091
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.756860555609
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.773812400271
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.868065377136
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.923716299980
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.947384813795
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.950529312348
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.983775349742
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.984761308887
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -1.991416642684
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.032470632209
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.059760881356
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.076134723702
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.079286947464
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.086868036030
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.090251048397
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.090251048397, Relative change: 3.396e-01
+Total energy: -2.235992946813
+Total energy variance: 0.162042528995
+Particle number: 6.395256096862
+Particle number variance: 0.996743505006
+Alpha particle number: 2.934846107589
+Beta particle number: 3.460409989273
+Spin squared: 1.311492717429
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.111180848674
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.113475108807
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.113922344502
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.114856643844
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.115664081448
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.121921375083
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.145748771295
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.159661863754
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.200553006328
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.209587124320
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.216728896294
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.216801783718
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.217248903903
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.229757265291
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.241621110617
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.243807870153
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.244359294297
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.249260538196
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.250586336207
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.252103539599
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.252103539599, Relative change: 7.743e-02
+Total energy: -2.365905433262
+Total energy variance: 0.129325057359
+Particle number: 6.407713480750
+Particle number variance: 0.755767187506
+Alpha particle number: 2.882149944969
+Beta particle number: 3.525563535781
+Spin squared: 1.102613055133
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.255416359976
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.255511215316
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.255586336040
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.255621986872
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.257337997217
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.257721832295
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.258361342338
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.272594896297
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.272732206818
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.274895077473
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.274896640786
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.274898236208
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.275017929396
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.275045829006
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.281762469370
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.282676922866
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.283121837042
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.285473260985
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.286216967662
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.288065143443
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.288065143443, Relative change: 1.597e-02
+Total energy: -2.411033039713
+Total energy variance: 0.116981842961
+Particle number: 6.312114782013
+Particle number variance: 0.598260258683
+Alpha particle number: 2.720067972851
+Beta particle number: 3.592046809162
+Spin squared: 1.248701177483
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.288262443439, Relative change: 8.623e-05, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.288454387422, Relative change: 8.388e-05, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.288641344838, Relative change: 8.170e-05, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.288823657018, Relative change: 7.966e-05, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289001639896, Relative change: 7.776e-05, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289175586454, Relative change: 7.599e-05, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289345768901, Relative change: 7.434e-05, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289512440637, Relative change: 7.280e-05, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289675838012, Relative change: 7.137e-05, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289836181905, Relative change: 7.003e-05, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.289993679150, Relative change: 6.878e-05, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.290148523808, Relative change: 6.762e-05, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.290300898325, Relative change: 6.653e-05, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.290450974561, Relative change: 6.553e-05, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.290598914722, Relative change: 6.459e-05, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.290744872191, Relative change: 6.372e-05, Accepted: 12/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.290888992279, Relative change: 6.291e-05, Accepted: 12/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291031412890, Relative change: 6.217e-05, Accepted: 12/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291172265112, Relative change: 6.148e-05, Accepted: 12/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291311673742, Relative change: 6.085e-05, Accepted: 12/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291449757747, Relative change: 6.026e-05, Accepted: 12/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291586630661, Relative change: 5.973e-05, Accepted: 12/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291722400924, Relative change: 5.925e-05, Accepted: 12/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291857172176, Relative change: 5.881e-05, Accepted: 12/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.291991043485, Relative change: 5.841e-05, Accepted: 12/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292124109532, Relative change: 5.806e-05, Accepted: 12/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292256460750, Relative change: 5.774e-05, Accepted: 12/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292388183411, Relative change: 5.746e-05, Accepted: 12/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292519359673, Relative change: 5.722e-05, Accepted: 12/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292650067577, Relative change: 5.701e-05, Accepted: 12/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292780381014, Relative change: 5.684e-05, Accepted: 12/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.292910369645, Relative change: 5.669e-05, Accepted: 12/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293040098788, Relative change: 5.658e-05, Accepted: 12/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293169629275, Relative change: 5.649e-05, Accepted: 12/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293299017280, Relative change: 5.642e-05, Accepted: 12/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293428314124, Relative change: 5.638e-05, Accepted: 12/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293557566058, Relative change: 5.636e-05, Accepted: 12/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293686814045, Relative change: 5.635e-05, Accepted: 12/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293816093520, Relative change: 5.636e-05, Accepted: 12/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.293945434171, Relative change: 5.639e-05, Accepted: 12/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294074859720, Relative change: 5.642e-05, Accepted: 12/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294204387720, Relative change: 5.646e-05, Accepted: 12/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294334029392, Relative change: 5.651e-05, Accepted: 12/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294463789489, Relative change: 5.656e-05, Accepted: 12/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294593666205, Relative change: 5.660e-05, Accepted: 12/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294723651145, Relative change: 5.665e-05, Accepted: 12/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294853729347, Relative change: 5.669e-05, Accepted: 12/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.294983879374, Relative change: 5.671e-05, Accepted: 12/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.295114073478, Relative change: 5.673e-05, Accepted: 12/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.05 + ((N_b - 3)**2)*0.05 + (S**2)*0.05: -2.295244277834, Relative change: 5.673e-05, Accepted: 12/12
+Total energy: -2.419512541073
+Total energy variance: 0.114859214114
+Particle number: 6.276853786721
+Particle number variance: 0.552466179477
+Alpha particle number: 2.684984560898
+Beta particle number: 3.591869225823
+Spin squared: 1.281393743870
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.221057424980
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.221108149212
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.221134521745
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.225866529931
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.230165969994
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.235266143887
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.239475871377
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.246810157782
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.246821665775
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.248551772634
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.248551815398
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.248552079281
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.248832101168
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.248850867425
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.251221429146
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.252143245854
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.254153769049
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.260424894355
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.264741993691
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.269540890736
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.269540890736, Relative change: 2.200e-02
+Total energy: -2.404663343887
+Total energy variance: 0.121414477758
+Particle number: 6.263365112997
+Particle number variance: 0.385834446359
+Alpha particle number: 2.995029156340
+Beta particle number: 3.268335956657
+Spin squared: 1.058092764382
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.269770095358, Relative change: 1.010e-04, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.269993352658, Relative change: 9.836e-05, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.270211107088, Relative change: 9.593e-05, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.270423749971, Relative change: 9.367e-05, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.270631627327, Relative change: 9.156e-05, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.270835046459, Relative change: 8.959e-05, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.271034281499, Relative change: 8.774e-05, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.271229578079, Relative change: 8.599e-05, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.271421157282, Relative change: 8.435e-05, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.271609218969, Relative change: 8.279e-05, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.271793944604, Relative change: 8.132e-05, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.271975499645, Relative change: 7.992e-05, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.272154035571, Relative change: 7.858e-05, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.272329691611, Relative change: 7.731e-05, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.272502596213, Relative change: 7.609e-05, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.272672868303, Relative change: 7.493e-05, Accepted: 12/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.272840618358, Relative change: 7.381e-05, Accepted: 12/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273005949333, Relative change: 7.274e-05, Accepted: 12/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273168957451, Relative change: 7.171e-05, Accepted: 12/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273329732894, Relative change: 7.073e-05, Accepted: 12/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273488360390, Relative change: 6.978e-05, Accepted: 12/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273644919737, Relative change: 6.886e-05, Accepted: 12/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273799486244, Relative change: 6.798e-05, Accepted: 12/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.273952131131, Relative change: 6.713e-05, Accepted: 12/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274102921869, Relative change: 6.631e-05, Accepted: 12/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274251922487, Relative change: 6.552e-05, Accepted: 12/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274399193839, Relative change: 6.476e-05, Accepted: 12/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274544793844, Relative change: 6.402e-05, Accepted: 12/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274688777699, Relative change: 6.330e-05, Accepted: 12/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274831198067, Relative change: 6.261e-05, Accepted: 12/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.274972105252, Relative change: 6.194e-05, Accepted: 12/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275111547351, Relative change: 6.129e-05, Accepted: 12/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275249570396, Relative change: 6.067e-05, Accepted: 12/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275386218479, Relative change: 6.006e-05, Accepted: 12/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275521533868, Relative change: 5.947e-05, Accepted: 12/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275655557116, Relative change: 5.890e-05, Accepted: 12/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275788327156, Relative change: 5.834e-05, Accepted: 12/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.275919881394, Relative change: 5.781e-05, Accepted: 12/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276050255787, Relative change: 5.728e-05, Accepted: 12/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276179484927, Relative change: 5.678e-05, Accepted: 12/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276307602106, Relative change: 5.629e-05, Accepted: 12/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276434639389, Relative change: 5.581e-05, Accepted: 12/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276560627673, Relative change: 5.534e-05, Accepted: 12/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276685596744, Relative change: 5.489e-05, Accepted: 12/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276809575337, Relative change: 5.446e-05, Accepted: 12/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.276932591183, Relative change: 5.403e-05, Accepted: 12/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277054671059, Relative change: 5.362e-05, Accepted: 12/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277175840835, Relative change: 5.321e-05, Accepted: 12/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277296125515, Relative change: 5.282e-05, Accepted: 12/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277415549282, Relative change: 5.244e-05, Accepted: 12/12
+Total energy: -2.405644719893
+Total energy variance: 0.123659958137
+Particle number: 6.229758538050
+Particle number variance: 0.349569320321
+Alpha particle number: 2.989637932354
+Beta particle number: 3.240120605696
+Spin squared: 1.032161125111
+Total energy: -2.405644719893
+Total energy variance: 0.123659958137
+Particle number: 6.229758538050
+Particle number variance: 0.349569320321
+Alpha particle number: 2.989637932354
+Beta particle number: 3.240120605696
+Spin squared: 1.032161125111
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277534135531, Relative change: 5.207e-05, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277651906910, Relative change: 5.171e-05, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277768885352, Relative change: 5.136e-05, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.277885092113, Relative change: 5.102e-05, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278000547798, Relative change: 5.069e-05, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278115272392, Relative change: 5.036e-05, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278229285292, Relative change: 5.005e-05, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278342605330, Relative change: 4.974e-05, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278455250801, Relative change: 4.944e-05, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278567239490, Relative change: 4.915e-05, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278678588688, Relative change: 4.887e-05, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278789315225, Relative change: 4.859e-05, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.278899435482, Relative change: 4.832e-05, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279008965418, Relative change: 4.806e-05, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279117920587, Relative change: 4.781e-05, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279226316155, Relative change: 4.756e-05, Accepted: 12/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279334166924, Relative change: 4.732e-05, Accepted: 12/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279441487343, Relative change: 4.708e-05, Accepted: 12/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279548291528, Relative change: 4.686e-05, Accepted: 12/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279654593276, Relative change: 4.663e-05, Accepted: 12/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279760406083, Relative change: 4.642e-05, Accepted: 12/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279865743154, Relative change: 4.621e-05, Accepted: 12/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.279970617421, Relative change: 4.600e-05, Accepted: 12/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280075041557, Relative change: 4.580e-05, Accepted: 12/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280179027983, Relative change: 4.561e-05, Accepted: 12/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280282588887, Relative change: 4.542e-05, Accepted: 12/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280385736233, Relative change: 4.523e-05, Accepted: 12/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280488481772, Relative change: 4.506e-05, Accepted: 12/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280590837052, Relative change: 4.488e-05, Accepted: 12/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280692813432, Relative change: 4.471e-05, Accepted: 12/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280794422090, Relative change: 4.455e-05, Accepted: 12/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280895674032, Relative change: 4.439e-05, Accepted: 12/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.280996580102, Relative change: 4.424e-05, Accepted: 12/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281097150992, Relative change: 4.409e-05, Accepted: 12/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281197397249, Relative change: 4.395e-05, Accepted: 12/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281297329285, Relative change: 4.381e-05, Accepted: 12/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281396957383, Relative change: 4.367e-05, Accepted: 12/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281496291707, Relative change: 4.354e-05, Accepted: 12/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281595342308, Relative change: 4.341e-05, Accepted: 12/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281694119131, Relative change: 4.329e-05, Accepted: 12/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281792632024, Relative change: 4.318e-05, Accepted: 12/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281890890741, Relative change: 4.306e-05, Accepted: 12/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.281988904953, Relative change: 4.295e-05, Accepted: 12/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282086684251, Relative change: 4.285e-05, Accepted: 12/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282184238151, Relative change: 4.275e-05, Accepted: 12/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282281576105, Relative change: 4.265e-05, Accepted: 12/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282378707501, Relative change: 4.256e-05, Accepted: 12/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282475641671, Relative change: 4.247e-05, Accepted: 12/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282572387897, Relative change: 4.239e-05, Accepted: 12/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282668955413, Relative change: 4.231e-05, Accepted: 12/12
+Total energy: -2.404875891414
+Total energy variance: 0.126251243248
+Particle number: 6.212926579415
+Particle number variance: 0.326768818530
+Alpha particle number: 2.993911570718
+Beta particle number: 3.219015008697
+Spin squared: 1.005261102275
+Total energy: -2.404875891414
+Total energy variance: 0.126251243248
+Particle number: 6.212926579415
+Particle number variance: 0.326768818530
+Alpha particle number: 2.993911570718
+Beta particle number: 3.219015008697
+Spin squared: 1.005261102275
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282784503739
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.282950917357
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.283425355686
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.284526031462
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.286486112675
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.310889278150
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.313484629318
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.316243013148
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.316266576726
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.317023889269
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.317024179174
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.317024181681
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.317116093555
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.317117214106
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.317358127505
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.322214470914
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.350638379410
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.357253712966
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.379840807252
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.380941170841
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.08 + ((N_b - 3)**2)*0.08 + (S**2)*0.08: -2.380941170841, Relative change: 4.305e-02
+Total energy: -2.422547872188
+Total energy variance: 0.163173835342
+Particle number: 6.039212049090
+Particle number variance: 0.060121338949
+Alpha particle number: 3.018984373486
+Beta particle number: 3.020227675604
+Spin squared: 0.458872461221
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.345833188359, Relative change: 5.536e-04, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.347086042311, Relative change: 5.341e-04, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.348297218791, Relative change: 5.160e-04, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.349469671263, Relative change: 4.993e-04, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.350606011607, Relative change: 4.837e-04, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.351708556880, Relative change: 4.690e-04, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.352779369312, Relative change: 4.553e-04, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.353820290523, Relative change: 4.424e-04, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.354832970828, Relative change: 4.302e-04, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.355818894339, Relative change: 4.187e-04, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.356779400508, Relative change: 4.077e-04, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.357715702607, Relative change: 3.973e-04, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.358628903621, Relative change: 3.873e-04, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.359520009909, Relative change: 3.778e-04, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.360389942983, Relative change: 3.687e-04, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.361239549653, Relative change: 3.599e-04, Accepted: 12/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.362069610797, Relative change: 3.515e-04, Accepted: 12/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.362880848937, Relative change: 3.434e-04, Accepted: 12/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.363673934808, Relative change: 3.356e-04, Accepted: 12/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.364449493047, Relative change: 3.281e-04, Accepted: 12/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.365208107140, Relative change: 3.208e-04, Accepted: 12/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.365950323730, Relative change: 3.138e-04, Accepted: 12/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.366676656365, Relative change: 3.070e-04, Accepted: 12/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.367387588779, Relative change: 3.004e-04, Accepted: 12/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.368083577764, Relative change: 2.940e-04, Accepted: 12/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.368765055682, Relative change: 2.878e-04, Accepted: 12/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.369432432681, Relative change: 2.817e-04, Accepted: 12/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.370086098642, Relative change: 2.759e-04, Accepted: 12/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.370726424901, Relative change: 2.702e-04, Accepted: 12/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.371353765777, Relative change: 2.646e-04, Accepted: 12/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.371968459915, Relative change: 2.592e-04, Accepted: 12/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.372570831500, Relative change: 2.540e-04, Accepted: 12/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.373161191320, Relative change: 2.488e-04, Accepted: 12/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.373739837735, Relative change: 2.438e-04, Accepted: 12/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.374307057530, Relative change: 2.390e-04, Accepted: 12/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.374863126697, Relative change: 2.342e-04, Accepted: 12/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.375408311124, Relative change: 2.296e-04, Accepted: 12/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.375942867236, Relative change: 2.250e-04, Accepted: 12/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.376467042560, Relative change: 2.206e-04, Accepted: 12/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.376981076250, Relative change: 2.163e-04, Accepted: 12/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.377485199558, Relative change: 2.121e-04, Accepted: 12/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.377979636272, Relative change: 2.080e-04, Accepted: 12/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.378464603109, Relative change: 2.039e-04, Accepted: 12/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.378940310082, Relative change: 2.000e-04, Accepted: 12/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.379406960838, Relative change: 1.962e-04, Accepted: 12/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.379864752966, Relative change: 1.924e-04, Accepted: 12/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.380313878287, Relative change: 1.887e-04, Accepted: 12/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.380754523118, Relative change: 1.851e-04, Accepted: 12/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.381186868521, Relative change: 1.816e-04, Accepted: 12/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.381611090535, Relative change: 1.782e-04, Accepted: 12/12
+Total energy: -2.427475052401
+Total energy variance: 0.170087312891
+Particle number: 6.013745750867
+Particle number variance: 0.020763250297
+Alpha particle number: 3.008603679835
+Beta particle number: 3.005142071032
+Spin squared: 0.284813465478
+Starting Two site optimization...
+[Optimizer] Sweep 1/1 started.
+[Optimizer] [Sweep 1 Site pair 1-2] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.384983591608
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.388079123622
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.388100929728
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.394592015783
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.395248191020
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.398929202631
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.399440062060
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400731066923
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400823076813
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400931248308
+[Optimizer] [Sweep 1 Site pair 11-12] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400931259490
+[Optimizer] [Sweep 1 Site pair 10-11] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400931262650
+[Optimizer] [Sweep 1 Site pair 9-10] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400933492342
+[Optimizer] [Sweep 1 Site pair 8-9] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400934171017
+[Optimizer] [Sweep 1 Site pair 7-8] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.400955092645
+[Optimizer] [Sweep 1 Site pair 6-7] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.401046823709
+[Optimizer] [Sweep 1 Site pair 5-6] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.401198798928
+[Optimizer] [Sweep 1 Site pair 4-5] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.401215532698
+[Optimizer] [Sweep 1 Site pair 3-4] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402026931620
+[Optimizer] [Sweep 1 Site pair 2-3] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402033530134
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402033530134, Relative change: 8.575e-03
+Total energy: -2.419990832774
+Total energy variance: 0.178736322106
+Particle number: 5.999978689819
+Particle number variance: 0.000050914639
+Alpha particle number: 2.999975609618
+Beta particle number: 3.000003080201
+Spin squared: 0.119662439275
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402104404959, Relative change: 2.951e-05, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402172978250, Relative change: 2.855e-05, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402239365977, Relative change: 2.764e-05, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402303677599, Relative change: 2.677e-05, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402366016449, Relative change: 2.595e-05, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402426480088, Relative change: 2.517e-05, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402485160643, Relative change: 2.443e-05, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402542145123, Relative change: 2.372e-05, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402597515714, Relative change: 2.305e-05, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402651350067, Relative change: 2.241e-05, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402703721553, Relative change: 2.180e-05, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402754699519, Relative change: 2.122e-05, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402804349520, Relative change: 2.066e-05, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402852733535, Relative change: 2.014e-05, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402899910179, Relative change: 1.963e-05, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402945934896, Relative change: 1.915e-05, Accepted: 12/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.402990860145, Relative change: 1.870e-05, Accepted: 12/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403034735566, Relative change: 1.826e-05, Accepted: 12/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403077608150, Relative change: 1.784e-05, Accepted: 12/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403119522388, Relative change: 1.744e-05, Accepted: 12/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403160520415, Relative change: 1.706e-05, Accepted: 12/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403200642144, Relative change: 1.670e-05, Accepted: 12/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403239925399, Relative change: 1.635e-05, Accepted: 12/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403278406027, Relative change: 1.601e-05, Accepted: 12/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403316118015, Relative change: 1.569e-05, Accepted: 12/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403353093598, Relative change: 1.539e-05, Accepted: 12/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403389363353, Relative change: 1.509e-05, Accepted: 12/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403424956300, Relative change: 1.481e-05, Accepted: 12/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403459899983, Relative change: 1.454e-05, Accepted: 12/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403494220558, Relative change: 1.428e-05, Accepted: 12/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403527942872, Relative change: 1.403e-05, Accepted: 12/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403561090533, Relative change: 1.379e-05, Accepted: 12/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403593685981, Relative change: 1.356e-05, Accepted: 12/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403625750553, Relative change: 1.334e-05, Accepted: 12/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403657304548, Relative change: 1.313e-05, Accepted: 12/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403688367278, Relative change: 1.292e-05, Accepted: 12/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403718957128, Relative change: 1.273e-05, Accepted: 12/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403749091605, Relative change: 1.254e-05, Accepted: 12/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403778787388, Relative change: 1.235e-05, Accepted: 12/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403808060370, Relative change: 1.218e-05, Accepted: 12/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403836925705, Relative change: 1.201e-05, Accepted: 12/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403865397847, Relative change: 1.184e-05, Accepted: 12/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403893490584, Relative change: 1.169e-05, Accepted: 12/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403921217080, Relative change: 1.153e-05, Accepted: 12/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403948589907, Relative change: 1.139e-05, Accepted: 12/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.403975621072, Relative change: 1.124e-05, Accepted: 12/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404002322054, Relative change: 1.111e-05, Accepted: 12/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404028703828, Relative change: 1.097e-05, Accepted: 12/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404054776892, Relative change: 1.085e-05, Accepted: 12/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404080551292, Relative change: 1.072e-05, Accepted: 12/12
+Total energy: -2.418730007818
+Total energy variance: 0.180622602731
+Particle number: 5.999999472688
+Particle number variance: 0.000009423857
+Alpha particle number: 2.999997986999
+Beta particle number: 3.000001485688
+Spin squared: 0.097653403109
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404106036647, Relative change: 1.060e-05, Accepted: 12/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404131242173, Relative change: 1.048e-05, Accepted: 12/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404156176697, Relative change: 1.037e-05, Accepted: 12/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404180848684, Relative change: 1.026e-05, Accepted: 12/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404205266254, Relative change: 1.016e-05, Accepted: 12/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404229437197, Relative change: 1.005e-05, Accepted: 12/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404253368992, Relative change: 9.954e-06, Accepted: 12/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404277068823, Relative change: 9.857e-06, Accepted: 12/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404300543593, Relative change: 9.764e-06, Accepted: 12/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404323799937, Relative change: 9.673e-06, Accepted: 12/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404346844236, Relative change: 9.585e-06, Accepted: 12/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404369682634, Relative change: 9.499e-06, Accepted: 12/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404392321040, Relative change: 9.416e-06, Accepted: 12/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404414765149, Relative change: 9.335e-06, Accepted: 12/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404437020446, Relative change: 9.256e-06, Accepted: 12/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404459092220, Relative change: 9.180e-06, Accepted: 11/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404480985571, Relative change: 9.105e-06, Accepted: 11/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404502705421, Relative change: 9.033e-06, Accepted: 11/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404524256520, Relative change: 8.963e-06, Accepted: 11/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404545643456, Relative change: 8.894e-06, Accepted: 11/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404566870662, Relative change: 8.828e-06, Accepted: 11/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404587942421, Relative change: 8.763e-06, Accepted: 11/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404608862877, Relative change: 8.700e-06, Accepted: 11/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404629636038, Relative change: 8.639e-06, Accepted: 11/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404650265785, Relative change: 8.579e-06, Accepted: 11/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404670755874, Relative change: 8.521e-06, Accepted: 11/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404691109943, Relative change: 8.464e-06, Accepted: 11/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404711331521, Relative change: 8.409e-06, Accepted: 11/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404731424026, Relative change: 8.355e-06, Accepted: 11/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404751390775, Relative change: 8.303e-06, Accepted: 11/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404771234986, Relative change: 8.252e-06, Accepted: 11/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404790959785, Relative change: 8.202e-06, Accepted: 11/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404810568205, Relative change: 8.154e-06, Accepted: 11/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404830063195, Relative change: 8.107e-06, Accepted: 11/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404849447619, Relative change: 8.061e-06, Accepted: 11/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404868724263, Relative change: 8.016e-06, Accepted: 11/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404887895838, Relative change: 7.972e-06, Accepted: 11/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404906964980, Relative change: 7.929e-06, Accepted: 11/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404925934257, Relative change: 7.888e-06, Accepted: 11/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404944806168, Relative change: 7.847e-06, Accepted: 11/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404963583148, Relative change: 7.808e-06, Accepted: 11/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.404982267572, Relative change: 7.769e-06, Accepted: 11/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405000861752, Relative change: 7.732e-06, Accepted: 11/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405019367945, Relative change: 7.695e-06, Accepted: 11/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405037788352, Relative change: 7.659e-06, Accepted: 11/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405056125123, Relative change: 7.624e-06, Accepted: 11/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405074380355, Relative change: 7.590e-06, Accepted: 11/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405092556096, Relative change: 7.557e-06, Accepted: 11/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405110654348, Relative change: 7.525e-06, Accepted: 11/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405128677067, Relative change: 7.494e-06, Accepted: 11/12
+[Optimizer] [Sweep 51] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405146626164, Relative change: 7.463e-06, Accepted: 11/12
+[Optimizer] [Sweep 52] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405164503510, Relative change: 7.433e-06, Accepted: 11/12
+[Optimizer] [Sweep 53] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405182310934, Relative change: 7.404e-06, Accepted: 11/12
+[Optimizer] [Sweep 54] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405200050226, Relative change: 7.375e-06, Accepted: 11/12
+[Optimizer] [Sweep 55] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405217723139, Relative change: 7.348e-06, Accepted: 11/12
+[Optimizer] [Sweep 56] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405235331387, Relative change: 7.321e-06, Accepted: 11/12
+[Optimizer] [Sweep 57] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405252876652, Relative change: 7.295e-06, Accepted: 11/12
+[Optimizer] [Sweep 58] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405270360579, Relative change: 7.269e-06, Accepted: 11/12
+[Optimizer] [Sweep 59] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405287784784, Relative change: 7.244e-06, Accepted: 11/12
+[Optimizer] [Sweep 60] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405305150847, Relative change: 7.220e-06, Accepted: 11/12
+[Optimizer] [Sweep 61] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405322460320, Relative change: 7.196e-06, Accepted: 11/12
+[Optimizer] [Sweep 62] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405339714725, Relative change: 7.173e-06, Accepted: 11/12
+[Optimizer] [Sweep 63] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405356915555, Relative change: 7.151e-06, Accepted: 11/12
+[Optimizer] [Sweep 64] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405374064276, Relative change: 7.129e-06, Accepted: 11/12
+[Optimizer] [Sweep 65] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405391162326, Relative change: 7.108e-06, Accepted: 11/12
+[Optimizer] [Sweep 66] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405408211120, Relative change: 7.088e-06, Accepted: 11/12
+[Optimizer] [Sweep 67] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405425212044, Relative change: 7.068e-06, Accepted: 11/12
+[Optimizer] [Sweep 68] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405442166463, Relative change: 7.048e-06, Accepted: 11/12
+[Optimizer] [Sweep 69] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405459075717, Relative change: 7.030e-06, Accepted: 11/12
+[Optimizer] [Sweep 70] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405475941125, Relative change: 7.011e-06, Accepted: 11/12
+[Optimizer] [Sweep 71] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405492763982, Relative change: 6.994e-06, Accepted: 11/12
+[Optimizer] [Sweep 72] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405509545563, Relative change: 6.976e-06, Accepted: 11/12
+[Optimizer] [Sweep 73] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405526287122, Relative change: 6.960e-06, Accepted: 11/12
+[Optimizer] [Sweep 74] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405542989895, Relative change: 6.944e-06, Accepted: 11/12
+[Optimizer] [Sweep 75] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405559655096, Relative change: 6.928e-06, Accepted: 11/12
+[Optimizer] [Sweep 76] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405576283921, Relative change: 6.913e-06, Accepted: 11/12
+[Optimizer] [Sweep 77] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405592877550, Relative change: 6.898e-06, Accepted: 11/12
+[Optimizer] [Sweep 78] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405609437144, Relative change: 6.884e-06, Accepted: 11/12
+[Optimizer] [Sweep 79] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405625963845, Relative change: 6.870e-06, Accepted: 11/12
+[Optimizer] [Sweep 80] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405642458783, Relative change: 6.857e-06, Accepted: 11/12
+[Optimizer] [Sweep 81] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405658923069, Relative change: 6.844e-06, Accepted: 11/12
+[Optimizer] [Sweep 82] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405675357799, Relative change: 6.832e-06, Accepted: 11/12
+[Optimizer] [Sweep 83] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405691764055, Relative change: 6.820e-06, Accepted: 11/12
+[Optimizer] [Sweep 84] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405708142904, Relative change: 6.808e-06, Accepted: 11/12
+[Optimizer] [Sweep 85] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405724495398, Relative change: 6.797e-06, Accepted: 11/12
+[Optimizer] [Sweep 86] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405740822577, Relative change: 6.787e-06, Accepted: 11/12
+[Optimizer] [Sweep 87] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405757125468, Relative change: 6.777e-06, Accepted: 11/12
+[Optimizer] [Sweep 88] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405773405082, Relative change: 6.767e-06, Accepted: 11/12
+[Optimizer] [Sweep 89] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405789662422, Relative change: 6.758e-06, Accepted: 11/12
+[Optimizer] [Sweep 90] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405805898477, Relative change: 6.749e-06, Accepted: 11/12
+[Optimizer] [Sweep 91] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405822114223, Relative change: 6.740e-06, Accepted: 11/12
+[Optimizer] [Sweep 92] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405838310627, Relative change: 6.732e-06, Accepted: 11/12
+[Optimizer] [Sweep 93] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405854488644, Relative change: 6.724e-06, Accepted: 11/12
+[Optimizer] [Sweep 94] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405870649219, Relative change: 6.717e-06, Accepted: 11/12
+[Optimizer] [Sweep 95] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405886793285, Relative change: 6.710e-06, Accepted: 11/12
+[Optimizer] [Sweep 96] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405902921768, Relative change: 6.704e-06, Accepted: 11/12
+[Optimizer] [Sweep 97] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405919035582, Relative change: 6.698e-06, Accepted: 11/12
+[Optimizer] [Sweep 98] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405935135632, Relative change: 6.692e-06, Accepted: 11/12
+[Optimizer] [Sweep 99] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405951222815, Relative change: 6.686e-06, Accepted: 11/12
+[Optimizer] [Sweep 100] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405967298018, Relative change: 6.681e-06, Accepted: 11/12
+[Optimizer] [Sweep 101] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405983362121, Relative change: 6.677e-06, Accepted: 11/12
+[Optimizer] [Sweep 102] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.405999415995, Relative change: 6.672e-06, Accepted: 11/12
+[Optimizer] [Sweep 103] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406015460501, Relative change: 6.669e-06, Accepted: 11/12
+[Optimizer] [Sweep 104] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406031496497, Relative change: 6.665e-06, Accepted: 11/12
+[Optimizer] [Sweep 105] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406047524830, Relative change: 6.662e-06, Accepted: 11/12
+[Optimizer] [Sweep 106] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406063546340, Relative change: 6.659e-06, Accepted: 11/12
+[Optimizer] [Sweep 107] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406079561861, Relative change: 6.656e-06, Accepted: 11/12
+[Optimizer] [Sweep 108] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406095572221, Relative change: 6.654e-06, Accepted: 11/12
+[Optimizer] [Sweep 109] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406111578239, Relative change: 6.652e-06, Accepted: 11/12
+[Optimizer] [Sweep 110] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406127580731, Relative change: 6.651e-06, Accepted: 11/12
+[Optimizer] [Sweep 111] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406143580504, Relative change: 6.650e-06, Accepted: 11/12
+[Optimizer] [Sweep 112] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406159578360, Relative change: 6.649e-06, Accepted: 11/12
+[Optimizer] [Sweep 113] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406175575097, Relative change: 6.648e-06, Accepted: 11/12
+[Optimizer] [Sweep 114] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406191571505, Relative change: 6.648e-06, Accepted: 11/12
+[Optimizer] [Sweep 115] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406207568371, Relative change: 6.648e-06, Accepted: 11/12
+[Optimizer] [Sweep 116] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406223566476, Relative change: 6.649e-06, Accepted: 11/12
+[Optimizer] [Sweep 117] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406239566595, Relative change: 6.649e-06, Accepted: 11/12
+[Optimizer] [Sweep 118] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406255569500, Relative change: 6.651e-06, Accepted: 11/12
+[Optimizer] [Sweep 119] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406271575958, Relative change: 6.652e-06, Accepted: 11/12
+[Optimizer] [Sweep 120] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406287586731, Relative change: 6.654e-06, Accepted: 11/12
+[Optimizer] [Sweep 121] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406303602578, Relative change: 6.656e-06, Accepted: 11/12
+[Optimizer] [Sweep 122] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406319624253, Relative change: 6.658e-06, Accepted: 11/12
+[Optimizer] [Sweep 123] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406335652507, Relative change: 6.661e-06, Accepted: 11/12
+[Optimizer] [Sweep 124] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406351688086, Relative change: 6.664e-06, Accepted: 11/12
+[Optimizer] [Sweep 125] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406367731734, Relative change: 6.667e-06, Accepted: 11/12
+[Optimizer] [Sweep 126] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406383784190, Relative change: 6.671e-06, Accepted: 11/12
+[Optimizer] [Sweep 127] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406399846192, Relative change: 6.675e-06, Accepted: 11/12
+[Optimizer] [Sweep 128] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406415918473, Relative change: 6.679e-06, Accepted: 11/12
+[Optimizer] [Sweep 129] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406432001764, Relative change: 6.684e-06, Accepted: 11/12
+[Optimizer] [Sweep 130] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406448096793, Relative change: 6.688e-06, Accepted: 11/12
+[Optimizer] [Sweep 131] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406464204284, Relative change: 6.693e-06, Accepted: 11/12
+[Optimizer] [Sweep 132] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406480324962, Relative change: 6.699e-06, Accepted: 11/12
+[Optimizer] [Sweep 133] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406496459545, Relative change: 6.705e-06, Accepted: 11/12
+[Optimizer] [Sweep 134] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406512608753, Relative change: 6.711e-06, Accepted: 11/12
+[Optimizer] [Sweep 135] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406528773302, Relative change: 6.717e-06, Accepted: 11/12
+[Optimizer] [Sweep 136] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406544953905, Relative change: 6.724e-06, Accepted: 11/12
+[Optimizer] [Sweep 137] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406561151274, Relative change: 6.731e-06, Accepted: 11/12
+[Optimizer] [Sweep 138] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406577366121, Relative change: 6.738e-06, Accepted: 11/12
+[Optimizer] [Sweep 139] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406593599154, Relative change: 6.745e-06, Accepted: 11/12
+[Optimizer] [Sweep 140] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406609851081, Relative change: 6.753e-06, Accepted: 11/12
+[Optimizer] [Sweep 141] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406626122606, Relative change: 6.761e-06, Accepted: 11/12
+[Optimizer] [Sweep 142] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406642414436, Relative change: 6.770e-06, Accepted: 11/12
+[Optimizer] [Sweep 143] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406658727273, Relative change: 6.778e-06, Accepted: 11/12
+[Optimizer] [Sweep 144] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406675061819, Relative change: 6.787e-06, Accepted: 11/12
+[Optimizer] [Sweep 145] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406691418777, Relative change: 6.796e-06, Accepted: 11/12
+[Optimizer] [Sweep 146] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406707798847, Relative change: 6.806e-06, Accepted: 11/12
+[Optimizer] [Sweep 147] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406724202729, Relative change: 6.816e-06, Accepted: 11/12
+[Optimizer] [Sweep 148] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406740631122, Relative change: 6.826e-06, Accepted: 11/12
+[Optimizer] [Sweep 149] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406757084725, Relative change: 6.836e-06, Accepted: 11/12
+[Optimizer] [Sweep 150] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406773564236, Relative change: 6.847e-06, Accepted: 11/12
+[Optimizer] [Sweep 151] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406790070353, Relative change: 6.858e-06, Accepted: 11/12
+[Optimizer] [Sweep 152] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406806603774, Relative change: 6.869e-06, Accepted: 11/12
+[Optimizer] [Sweep 153] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406823165195, Relative change: 6.881e-06, Accepted: 11/12
+[Optimizer] [Sweep 154] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406839755316, Relative change: 6.893e-06, Accepted: 11/12
+[Optimizer] [Sweep 155] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406856374833, Relative change: 6.905e-06, Accepted: 11/12
+[Optimizer] [Sweep 156] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406873024444, Relative change: 6.918e-06, Accepted: 11/12
+[Optimizer] [Sweep 157] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406889704847, Relative change: 6.930e-06, Accepted: 11/12
+[Optimizer] [Sweep 158] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406906416739, Relative change: 6.943e-06, Accepted: 11/12
+[Optimizer] [Sweep 159] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406923160821, Relative change: 6.957e-06, Accepted: 11/12
+[Optimizer] [Sweep 160] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406939937789, Relative change: 6.970e-06, Accepted: 11/12
+[Optimizer] [Sweep 161] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406956748345, Relative change: 6.984e-06, Accepted: 11/12
+[Optimizer] [Sweep 162] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406973593187, Relative change: 6.998e-06, Accepted: 11/12
+[Optimizer] [Sweep 163] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.406990473018, Relative change: 7.013e-06, Accepted: 11/12
+[Optimizer] [Sweep 164] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407007388539, Relative change: 7.028e-06, Accepted: 11/12
+[Optimizer] [Sweep 165] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407024340452, Relative change: 7.043e-06, Accepted: 11/12
+[Optimizer] [Sweep 166] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407041329461, Relative change: 7.058e-06, Accepted: 11/12
+[Optimizer] [Sweep 167] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407058356270, Relative change: 7.074e-06, Accepted: 11/12
+[Optimizer] [Sweep 168] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407075421586, Relative change: 7.090e-06, Accepted: 11/12
+[Optimizer] [Sweep 169] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407092526114, Relative change: 7.106e-06, Accepted: 11/12
+[Optimizer] [Sweep 170] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407109670563, Relative change: 7.122e-06, Accepted: 11/12
+[Optimizer] [Sweep 171] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407126855643, Relative change: 7.139e-06, Accepted: 11/12
+[Optimizer] [Sweep 172] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407144082063, Relative change: 7.156e-06, Accepted: 11/12
+[Optimizer] [Sweep 173] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407161350537, Relative change: 7.174e-06, Accepted: 11/12
+[Optimizer] [Sweep 174] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407178661778, Relative change: 7.192e-06, Accepted: 11/12
+[Optimizer] [Sweep 175] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407196016500, Relative change: 7.210e-06, Accepted: 11/12
+[Optimizer] [Sweep 176] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407213415423, Relative change: 7.228e-06, Accepted: 11/12
+[Optimizer] [Sweep 177] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407230859263, Relative change: 7.246e-06, Accepted: 11/12
+[Optimizer] [Sweep 178] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407248348741, Relative change: 7.265e-06, Accepted: 11/12
+[Optimizer] [Sweep 179] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407265884580, Relative change: 7.285e-06, Accepted: 11/12
+[Optimizer] [Sweep 180] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407283467504, Relative change: 7.304e-06, Accepted: 11/12
+[Optimizer] [Sweep 181] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407301098239, Relative change: 7.324e-06, Accepted: 11/12
+[Optimizer] [Sweep 182] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407318777514, Relative change: 7.344e-06, Accepted: 11/12
+[Optimizer] [Sweep 183] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407336506058, Relative change: 7.364e-06, Accepted: 11/12
+[Optimizer] [Sweep 184] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407354284604, Relative change: 7.385e-06, Accepted: 11/12
+[Optimizer] [Sweep 185] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407372113886, Relative change: 7.406e-06, Accepted: 11/12
+[Optimizer] [Sweep 186] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407389994643, Relative change: 7.427e-06, Accepted: 11/12
+[Optimizer] [Sweep 187] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407407927611, Relative change: 7.449e-06, Accepted: 11/12
+[Optimizer] [Sweep 188] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407425913535, Relative change: 7.471e-06, Accepted: 11/12
+[Optimizer] [Sweep 189] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407443953156, Relative change: 7.493e-06, Accepted: 11/12
+[Optimizer] [Sweep 190] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407462047222, Relative change: 7.516e-06, Accepted: 11/12
+[Optimizer] [Sweep 191] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407480196482, Relative change: 7.539e-06, Accepted: 11/12
+[Optimizer] [Sweep 192] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407498401686, Relative change: 7.562e-06, Accepted: 11/12
+[Optimizer] [Sweep 193] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407516663590, Relative change: 7.585e-06, Accepted: 11/12
+[Optimizer] [Sweep 194] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407534982950, Relative change: 7.609e-06, Accepted: 11/12
+[Optimizer] [Sweep 195] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407553360526, Relative change: 7.633e-06, Accepted: 11/12
+[Optimizer] [Sweep 196] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407571797079, Relative change: 7.658e-06, Accepted: 11/12
+[Optimizer] [Sweep 197] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407590293374, Relative change: 7.683e-06, Accepted: 11/12
+[Optimizer] [Sweep 198] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407608850181, Relative change: 7.708e-06, Accepted: 11/12
+[Optimizer] [Sweep 199] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407627468268, Relative change: 7.733e-06, Accepted: 11/12
+[Optimizer] [Sweep 200] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407646148410, Relative change: 7.759e-06, Accepted: 11/12
+Total energy: -2.414948477961
+Total energy variance: 0.186269764049
+Particle number: 6.000000046703
+Particle number variance: 0.000000056936
+Alpha particle number: 3.000000030525
+Beta particle number: 3.000000016179
+Spin squared: 0.048682140042
+Starting Gate optimization...
+[Optimizer] [Sweep 1] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407664891384, Relative change: 7.785e-06, Accepted: 11/12
+[Optimizer] [Sweep 2] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407683697968, Relative change: 7.811e-06, Accepted: 11/12
+[Optimizer] [Sweep 3] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407702568946, Relative change: 7.838e-06, Accepted: 11/12
+[Optimizer] [Sweep 4] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407721505104, Relative change: 7.865e-06, Accepted: 11/12
+[Optimizer] [Sweep 5] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407740507229, Relative change: 7.892e-06, Accepted: 11/12
+[Optimizer] [Sweep 6] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407759576114, Relative change: 7.920e-06, Accepted: 11/12
+[Optimizer] [Sweep 7] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407778712555, Relative change: 7.948e-06, Accepted: 11/12
+[Optimizer] [Sweep 8] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407797917348, Relative change: 7.976e-06, Accepted: 11/12
+[Optimizer] [Sweep 9] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407817191296, Relative change: 8.005e-06, Accepted: 11/12
+[Optimizer] [Sweep 10] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407836535204, Relative change: 8.034e-06, Accepted: 11/12
+[Optimizer] [Sweep 11] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407855949879, Relative change: 8.063e-06, Accepted: 11/12
+[Optimizer] [Sweep 12] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407875436132, Relative change: 8.093e-06, Accepted: 11/12
+[Optimizer] [Sweep 13] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407894994779, Relative change: 8.123e-06, Accepted: 11/12
+[Optimizer] [Sweep 14] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407914626637, Relative change: 8.153e-06, Accepted: 11/12
+[Optimizer] [Sweep 15] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407934332527, Relative change: 8.184e-06, Accepted: 10/12
+[Optimizer] [Sweep 16] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407954113274, Relative change: 8.215e-06, Accepted: 10/12
+[Optimizer] [Sweep 17] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407973969708, Relative change: 8.246e-06, Accepted: 11/12
+[Optimizer] [Sweep 18] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.407993902658, Relative change: 8.278e-06, Accepted: 10/12
+[Optimizer] [Sweep 19] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408013912960, Relative change: 8.310e-06, Accepted: 10/12
+[Optimizer] [Sweep 20] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408034001454, Relative change: 8.342e-06, Accepted: 11/12
+[Optimizer] [Sweep 21] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408054168979, Relative change: 8.375e-06, Accepted: 10/12
+[Optimizer] [Sweep 22] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408074416383, Relative change: 8.408e-06, Accepted: 11/12
+[Optimizer] [Sweep 23] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408094744514, Relative change: 8.442e-06, Accepted: 10/12
+[Optimizer] [Sweep 24] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408115154223, Relative change: 8.475e-06, Accepted: 10/12
+[Optimizer] [Sweep 25] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408135646368, Relative change: 8.510e-06, Accepted: 10/12
+[Optimizer] [Sweep 26] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408156221807, Relative change: 8.544e-06, Accepted: 10/12
+[Optimizer] [Sweep 27] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408176881404, Relative change: 8.579e-06, Accepted: 10/12
+[Optimizer] [Sweep 28] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408197626024, Relative change: 8.614e-06, Accepted: 10/12
+[Optimizer] [Sweep 29] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408218456540, Relative change: 8.650e-06, Accepted: 11/12
+[Optimizer] [Sweep 30] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408239373821, Relative change: 8.686e-06, Accepted: 10/12
+[Optimizer] [Sweep 31] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408260378748, Relative change: 8.722e-06, Accepted: 11/12
+[Optimizer] [Sweep 32] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408281472198, Relative change: 8.759e-06, Accepted: 10/12
+[Optimizer] [Sweep 33] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408302655056, Relative change: 8.796e-06, Accepted: 10/12
+[Optimizer] [Sweep 34] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408323928211, Relative change: 8.833e-06, Accepted: 10/12
+[Optimizer] [Sweep 35] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408345292552, Relative change: 8.871e-06, Accepted: 11/12
+[Optimizer] [Sweep 36] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408366748974, Relative change: 8.909e-06, Accepted: 10/12
+[Optimizer] [Sweep 37] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408388298373, Relative change: 8.948e-06, Accepted: 10/12
+[Optimizer] [Sweep 38] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408409941653, Relative change: 8.987e-06, Accepted: 10/12
+[Optimizer] [Sweep 39] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408431679716, Relative change: 9.026e-06, Accepted: 11/12
+[Optimizer] [Sweep 40] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408453513471, Relative change: 9.066e-06, Accepted: 10/12
+[Optimizer] [Sweep 41] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408475443828, Relative change: 9.106e-06, Accepted: 10/12
+[Optimizer] [Sweep 42] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408497471703, Relative change: 9.146e-06, Accepted: 11/12
+[Optimizer] [Sweep 43] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408519598011, Relative change: 9.187e-06, Accepted: 10/12
+[Optimizer] [Sweep 44] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408541823676, Relative change: 9.228e-06, Accepted: 10/12
+[Optimizer] [Sweep 45] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408564149620, Relative change: 9.269e-06, Accepted: 11/12
+[Optimizer] [Sweep 46] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408586576770, Relative change: 9.311e-06, Accepted: 10/12
+[Optimizer] [Sweep 47] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408609106059, Relative change: 9.354e-06, Accepted: 11/12
+[Optimizer] [Sweep 48] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408631738416, Relative change: 9.396e-06, Accepted: 10/12
+[Optimizer] [Sweep 49] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408654474782, Relative change: 9.440e-06, Accepted: 11/12
+[Optimizer] [Sweep 50] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408677316092, Relative change: 9.483e-06, Accepted: 10/12
+[Optimizer] [Sweep 51] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408700263292, Relative change: 9.527e-06, Accepted: 11/12
+[Optimizer] [Sweep 52] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408723317324, Relative change: 9.571e-06, Accepted: 10/12
+[Optimizer] [Sweep 53] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408746479138, Relative change: 9.616e-06, Accepted: 11/12
+[Optimizer] [Sweep 54] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408769749683, Relative change: 9.661e-06, Accepted: 10/12
+[Optimizer] [Sweep 55] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408793129914, Relative change: 9.706e-06, Accepted: 11/12
+[Optimizer] [Sweep 56] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408816620786, Relative change: 9.752e-06, Accepted: 11/12
+[Optimizer] [Sweep 57] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408840223256, Relative change: 9.798e-06, Accepted: 10/12
+[Optimizer] [Sweep 58] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408863938288, Relative change: 9.845e-06, Accepted: 11/12
+[Optimizer] [Sweep 59] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408887766842, Relative change: 9.892e-06, Accepted: 11/12
+[Optimizer] [Sweep 60] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408911709885, Relative change: 9.939e-06, Accepted: 11/12
+[Optimizer] [Sweep 61] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408935768384, Relative change: 9.987e-06, Accepted: 11/12
+[Optimizer] [Sweep 62] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408959943308, Relative change: 1.004e-05, Accepted: 10/12
+[Optimizer] [Sweep 63] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.408984235630, Relative change: 1.008e-05, Accepted: 11/12
+[Optimizer] [Sweep 64] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409008646323, Relative change: 1.013e-05, Accepted: 11/12
+[Optimizer] [Sweep 65] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409033176362, Relative change: 1.018e-05, Accepted: 10/12
+[Optimizer] [Sweep 66] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409057826726, Relative change: 1.023e-05, Accepted: 11/12
+[Optimizer] [Sweep 67] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409082598392, Relative change: 1.028e-05, Accepted: 11/12
+[Optimizer] [Sweep 68] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409107492340, Relative change: 1.033e-05, Accepted: 10/12
+[Optimizer] [Sweep 69] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409132509552, Relative change: 1.038e-05, Accepted: 11/12
+[Optimizer] [Sweep 70] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409157651010, Relative change: 1.044e-05, Accepted: 10/12
+[Optimizer] [Sweep 71] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409182917700, Relative change: 1.049e-05, Accepted: 11/12
+[Optimizer] [Sweep 72] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409208310604, Relative change: 1.054e-05, Accepted: 10/12
+[Optimizer] [Sweep 73] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409233830710, Relative change: 1.059e-05, Accepted: 11/12
+[Optimizer] [Sweep 74] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409259479002, Relative change: 1.065e-05, Accepted: 10/12
+[Optimizer] [Sweep 75] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409285256470, Relative change: 1.070e-05, Accepted: 11/12
+[Optimizer] [Sweep 76] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409311164098, Relative change: 1.075e-05, Accepted: 10/12
+[Optimizer] [Sweep 77] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409337202876, Relative change: 1.081e-05, Accepted: 11/12
+[Optimizer] [Sweep 78] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409363373790, Relative change: 1.086e-05, Accepted: 10/12
+[Optimizer] [Sweep 79] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409389677828, Relative change: 1.092e-05, Accepted: 10/12
+[Optimizer] [Sweep 80] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409416115979, Relative change: 1.097e-05, Accepted: 11/12
+[Optimizer] [Sweep 81] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409442689228, Relative change: 1.103e-05, Accepted: 11/12
+[Optimizer] [Sweep 82] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409469398560, Relative change: 1.109e-05, Accepted: 10/12
+[Optimizer] [Sweep 83] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409496244964, Relative change: 1.114e-05, Accepted: 11/12
+[Optimizer] [Sweep 84] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409523229422, Relative change: 1.120e-05, Accepted: 10/12
+[Optimizer] [Sweep 85] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409550352918, Relative change: 1.126e-05, Accepted: 10/12
+[Optimizer] [Sweep 86] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409577616434, Relative change: 1.131e-05, Accepted: 11/12
+[Optimizer] [Sweep 87] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409605020951, Relative change: 1.137e-05, Accepted: 10/12
+[Optimizer] [Sweep 88] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409632567447, Relative change: 1.143e-05, Accepted: 10/12
+[Optimizer] [Sweep 89] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409660256899, Relative change: 1.149e-05, Accepted: 11/12
+[Optimizer] [Sweep 90] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409688090281, Relative change: 1.155e-05, Accepted: 10/12
+[Optimizer] [Sweep 91] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409716068566, Relative change: 1.161e-05, Accepted: 11/12
+[Optimizer] [Sweep 92] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409744192722, Relative change: 1.167e-05, Accepted: 10/12
+[Optimizer] [Sweep 93] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409772463716, Relative change: 1.173e-05, Accepted: 10/12
+[Optimizer] [Sweep 94] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409800882512, Relative change: 1.179e-05, Accepted: 11/12
+[Optimizer] [Sweep 95] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409829450068, Relative change: 1.185e-05, Accepted: 10/12
+[Optimizer] [Sweep 96] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409858167341, Relative change: 1.192e-05, Accepted: 10/12
+[Optimizer] [Sweep 97] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409887035284, Relative change: 1.198e-05, Accepted: 11/12
+[Optimizer] [Sweep 98] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409916054844, Relative change: 1.204e-05, Accepted: 10/12
+[Optimizer] [Sweep 99] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409945226964, Relative change: 1.211e-05, Accepted: 10/12
+[Optimizer] [Sweep 100] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.409974552585, Relative change: 1.217e-05, Accepted: 11/12
+[Optimizer] [Sweep 101] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410004032638, Relative change: 1.223e-05, Accepted: 10/12
+[Optimizer] [Sweep 102] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410033668053, Relative change: 1.230e-05, Accepted: 11/12
+[Optimizer] [Sweep 103] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410063459752, Relative change: 1.236e-05, Accepted: 10/12
+[Optimizer] [Sweep 104] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410093408651, Relative change: 1.243e-05, Accepted: 10/12
+[Optimizer] [Sweep 105] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410123515664, Relative change: 1.249e-05, Accepted: 11/12
+[Optimizer] [Sweep 106] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410153781691, Relative change: 1.256e-05, Accepted: 10/12
+[Optimizer] [Sweep 107] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410184207632, Relative change: 1.262e-05, Accepted: 10/12
+[Optimizer] [Sweep 108] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410214794380, Relative change: 1.269e-05, Accepted: 11/12
+[Optimizer] [Sweep 109] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410245542818, Relative change: 1.276e-05, Accepted: 10/12
+[Optimizer] [Sweep 110] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410276453836, Relative change: 1.282e-05, Accepted: 11/12
+[Optimizer] [Sweep 111] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410307528337, Relative change: 1.289e-05, Accepted: 11/12
+[Optimizer] [Sweep 112] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410338767391, Relative change: 1.296e-05, Accepted: 11/12
+[Optimizer] [Sweep 113] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410370177345, Relative change: 1.303e-05, Accepted: 11/12
+[Optimizer] [Sweep 114] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410408328871, Relative change: 1.583e-05, Accepted: 10/12
+[Optimizer] [Sweep 115] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410440101573, Relative change: 1.318e-05, Accepted: 10/12
+[Optimizer] [Sweep 116] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410488106099, Relative change: 1.992e-05, Accepted: 10/12
+[Optimizer] [Sweep 117] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410519472688, Relative change: 1.301e-05, Accepted: 11/12
+[Optimizer] [Sweep 118] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410551550071, Relative change: 1.331e-05, Accepted: 11/12
+[Optimizer] [Sweep 119] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410583963916, Relative change: 1.345e-05, Accepted: 11/12
+[Optimizer] [Sweep 120] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410616614328, Relative change: 1.354e-05, Accepted: 11/12
+[Optimizer] [Sweep 121] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410649467097, Relative change: 1.363e-05, Accepted: 11/12
+[Optimizer] [Sweep 122] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410682508408, Relative change: 1.371e-05, Accepted: 11/12
+[Optimizer] [Sweep 123] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410715732097, Relative change: 1.378e-05, Accepted: 11/12
+[Optimizer] [Sweep 124] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410749135289, Relative change: 1.386e-05, Accepted: 11/12
+[Optimizer] [Sweep 125] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410782716673, Relative change: 1.393e-05, Accepted: 11/12
+[Optimizer] [Sweep 126] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410816475740, Relative change: 1.400e-05, Accepted: 10/12
+[Optimizer] [Sweep 127] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410850412424, Relative change: 1.408e-05, Accepted: 10/12
+[Optimizer] [Sweep 128] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410884526904, Relative change: 1.415e-05, Accepted: 10/12
+[Optimizer] [Sweep 129] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410918819504, Relative change: 1.422e-05, Accepted: 10/12
+[Optimizer] [Sweep 130] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410953290634, Relative change: 1.430e-05, Accepted: 10/12
+[Optimizer] [Sweep 131] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.410987940753, Relative change: 1.437e-05, Accepted: 10/12
+[Optimizer] [Sweep 132] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411022770345, Relative change: 1.445e-05, Accepted: 10/12
+[Optimizer] [Sweep 133] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411057779908, Relative change: 1.452e-05, Accepted: 10/12
+[Optimizer] [Sweep 134] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411092969941, Relative change: 1.460e-05, Accepted: 10/12
+[Optimizer] [Sweep 135] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411128340938, Relative change: 1.467e-05, Accepted: 10/12
+[Optimizer] [Sweep 136] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411163893386, Relative change: 1.475e-05, Accepted: 10/12
+[Optimizer] [Sweep 137] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411199627758, Relative change: 1.482e-05, Accepted: 10/12
+[Optimizer] [Sweep 138] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411235544510, Relative change: 1.490e-05, Accepted: 10/12
+[Optimizer] [Sweep 139] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411271644085, Relative change: 1.497e-05, Accepted: 10/12
+[Optimizer] [Sweep 140] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411307926902, Relative change: 1.505e-05, Accepted: 10/12
+[Optimizer] [Sweep 141] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411344393364, Relative change: 1.512e-05, Accepted: 10/12
+[Optimizer] [Sweep 142] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411381043849, Relative change: 1.520e-05, Accepted: 10/12
+[Optimizer] [Sweep 143] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411417878716, Relative change: 1.528e-05, Accepted: 10/12
+[Optimizer] [Sweep 144] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411454898297, Relative change: 1.535e-05, Accepted: 10/12
+[Optimizer] [Sweep 145] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411492102903, Relative change: 1.543e-05, Accepted: 10/12
+[Optimizer] [Sweep 146] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411529492817, Relative change: 1.550e-05, Accepted: 10/12
+[Optimizer] [Sweep 147] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411567068300, Relative change: 1.558e-05, Accepted: 10/12
+[Optimizer] [Sweep 148] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411604829584, Relative change: 1.566e-05, Accepted: 10/12
+[Optimizer] [Sweep 149] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411642776873, Relative change: 1.574e-05, Accepted: 10/12
+[Optimizer] [Sweep 150] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411680910347, Relative change: 1.581e-05, Accepted: 10/12
+[Optimizer] [Sweep 151] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411719230154, Relative change: 1.589e-05, Accepted: 10/12
+[Optimizer] [Sweep 152] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411757736415, Relative change: 1.597e-05, Accepted: 10/12
+[Optimizer] [Sweep 153] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411796429221, Relative change: 1.604e-05, Accepted: 10/12
+[Optimizer] [Sweep 154] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411835308633, Relative change: 1.612e-05, Accepted: 10/12
+[Optimizer] [Sweep 155] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411874374682, Relative change: 1.620e-05, Accepted: 10/12
+[Optimizer] [Sweep 156] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411913627366, Relative change: 1.627e-05, Accepted: 10/12
+[Optimizer] [Sweep 157] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411953066651, Relative change: 1.635e-05, Accepted: 10/12
+[Optimizer] [Sweep 158] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.411992692472, Relative change: 1.643e-05, Accepted: 10/12
+[Optimizer] [Sweep 159] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412032504731, Relative change: 1.651e-05, Accepted: 10/12
+[Optimizer] [Sweep 160] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412072503294, Relative change: 1.658e-05, Accepted: 10/12
+[Optimizer] [Sweep 161] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412112687994, Relative change: 1.666e-05, Accepted: 10/12
+[Optimizer] [Sweep 162] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412153058630, Relative change: 1.674e-05, Accepted: 10/12
+[Optimizer] [Sweep 163] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412193614964, Relative change: 1.681e-05, Accepted: 10/12
+[Optimizer] [Sweep 164] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412234356723, Relative change: 1.689e-05, Accepted: 10/12
+[Optimizer] [Sweep 165] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412275283596, Relative change: 1.697e-05, Accepted: 10/12
+[Optimizer] [Sweep 166] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412316395237, Relative change: 1.704e-05, Accepted: 10/12
+[Optimizer] [Sweep 167] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412357691261, Relative change: 1.712e-05, Accepted: 10/12
+[Optimizer] [Sweep 168] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412399171244, Relative change: 1.719e-05, Accepted: 10/12
+[Optimizer] [Sweep 169] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412440834723, Relative change: 1.727e-05, Accepted: 10/12
+[Optimizer] [Sweep 170] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412482681197, Relative change: 1.735e-05, Accepted: 10/12
+[Optimizer] [Sweep 171] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412524710124, Relative change: 1.742e-05, Accepted: 9/12
+[Optimizer] [Sweep 172] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412566920924, Relative change: 1.750e-05, Accepted: 10/12
+[Optimizer] [Sweep 173] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412609312970, Relative change: 1.757e-05, Accepted: 9/12
+[Optimizer] [Sweep 174] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412651885602, Relative change: 1.765e-05, Accepted: 11/12
+[Optimizer] [Sweep 175] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412694638109, Relative change: 1.772e-05, Accepted: 9/12
+[Optimizer] [Sweep 176] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412737569744, Relative change: 1.779e-05, Accepted: 10/12
+[Optimizer] [Sweep 177] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412780679713, Relative change: 1.787e-05, Accepted: 9/12
+[Optimizer] [Sweep 178] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412823967181, Relative change: 1.794e-05, Accepted: 10/12
+[Optimizer] [Sweep 179] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412867431268, Relative change: 1.801e-05, Accepted: 9/12
+[Optimizer] [Sweep 180] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412911071049, Relative change: 1.809e-05, Accepted: 9/12
+[Optimizer] [Sweep 181] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412954885556, Relative change: 1.816e-05, Accepted: 10/12
+[Optimizer] [Sweep 182] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.412998873773, Relative change: 1.823e-05, Accepted: 10/12
+[Optimizer] [Sweep 183] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413043034639, Relative change: 1.830e-05, Accepted: 9/12
+[Optimizer] [Sweep 184] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413087367049, Relative change: 1.837e-05, Accepted: 10/12
+[Optimizer] [Sweep 185] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413131869849, Relative change: 1.844e-05, Accepted: 9/12
+[Optimizer] [Sweep 186] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413176541840, Relative change: 1.851e-05, Accepted: 11/12
+[Optimizer] [Sweep 187] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413221381771, Relative change: 1.858e-05, Accepted: 9/12
+[Optimizer] [Sweep 188] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413266388350, Relative change: 1.865e-05, Accepted: 10/12
+[Optimizer] [Sweep 189] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413311560232, Relative change: 1.872e-05, Accepted: 9/12
+[Optimizer] [Sweep 190] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413356896028, Relative change: 1.879e-05, Accepted: 10/12
+[Optimizer] [Sweep 191] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413402394295, Relative change: 1.885e-05, Accepted: 9/12
+[Optimizer] [Sweep 192] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413448053546, Relative change: 1.892e-05, Accepted: 9/12
+[Optimizer] [Sweep 193] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413493872243, Relative change: 1.898e-05, Accepted: 10/12
+[Optimizer] [Sweep 194] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413539848798, Relative change: 1.905e-05, Accepted: 10/12
+[Optimizer] [Sweep 195] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413585981575, Relative change: 1.911e-05, Accepted: 9/12
+[Optimizer] [Sweep 196] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413632268886, Relative change: 1.918e-05, Accepted: 10/12
+[Optimizer] [Sweep 197] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413678708996, Relative change: 1.924e-05, Accepted: 9/12
+[Optimizer] [Sweep 198] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413725300117, Relative change: 1.930e-05, Accepted: 9/12
+[Optimizer] [Sweep 199] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413772040414, Relative change: 1.936e-05, Accepted: 10/12
+[Optimizer] [Sweep 200] E + ((N_a - 3)**2)*0.15 + ((N_b - 3)**2)*0.15 + (S**2)*0.15: -2.413818927999, Relative change: 1.943e-05, Accepted: 9/12
+Total energy: -2.416704279657
+Total energy variance: 0.187006295158
+Particle number: 6.000000002673
+Particle number variance: 0.000000003228
+Alpha particle number: 3.000000002597
+Beta particle number: 3.000000000076
+Spin squared: 0.019235674490

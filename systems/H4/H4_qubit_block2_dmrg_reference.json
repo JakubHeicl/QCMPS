@@ -1,0 +1,195 @@
+{
+  "created_utc": "2026-11-27T07:53:26.749055+00:00",
+  "method": "Block2 0.5.4 two-site DMRG, SGB Pauli mode",
+  "input": "H4_qubit_hamiltonian.json",
+  "fcidump_sha256": "a1868f97dcbfa34ffb70a3c78fa2979081823781ece0c067e3a3b3791bbd67b3",
+  "site_order": "QCMPS physical qubits 0..7; Pauli strings left-to-right are sites 0..7",
+  "n_sites": 8,
+  "local_dimension": 2,
+  "sector_constraint": "none; Pauli mode does not enforce quantum numbers",
+  "exact_global_energy_hartree": -2.255962073365792,
+  "restarts": 10,
+  "max_sweeps": 100,
+  "results": [
+    {
+      "bond_dimension": 4,
+      "seed": 0,
+      "energy_hartree": -2.2416913507682867,
+      "dmrg_reported_energy_hartree": -2.245939080460613,
+      "particle_number": 3.999999999998827,
+      "alpha_number": 2.0000000000003415,
+      "beta_number": 1.999999999998486
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 1,
+      "energy_hartree": -2.2416903997381556,
+      "dmrg_reported_energy_hartree": -2.24593714957125,
+      "particle_number": 4.00000000000016,
+      "alpha_number": 2.0000000000001608,
+      "beta_number": 1.9999999999999996
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 2,
+      "energy_hartree": -2.2416912318503996,
+      "dmrg_reported_energy_hartree": -2.2459388405553744,
+      "particle_number": 4.000000000000001,
+      "alpha_number": 2.0000000000000004,
+      "beta_number": 1.9999999999999998
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 3,
+      "energy_hartree": -2.2416937260358942,
+      "dmrg_reported_energy_hartree": -2.245943909270192,
+      "particle_number": 3.999999999999999,
+      "alpha_number": 2.0,
+      "beta_number": 1.9999999999999991
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 4,
+      "energy_hartree": -2.2414408262717016,
+      "dmrg_reported_energy_hartree": -2.245129646645256,
+      "particle_number": 4.0,
+      "alpha_number": 2.0,
+      "beta_number": 2.0
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 5,
+      "energy_hartree": -2.241682956554257,
+      "dmrg_reported_energy_hartree": -2.245922027760902,
+      "particle_number": 4.000000000000001,
+      "alpha_number": 2.0000000000000013,
+      "beta_number": 1.9999999999999998
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 6,
+      "energy_hartree": 0.28817095618798527,
+      "dmrg_reported_energy_hartree": -2.2444663672215794,
+      "particle_number": 8.000000000000002,
+      "alpha_number": 4.000000000000001,
+      "beta_number": 4.000000000000001
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 7,
+      "energy_hartree": -2.2416971714543203,
+      "dmrg_reported_energy_hartree": -2.2459509108300164,
+      "particle_number": 4.000000000000002,
+      "alpha_number": 2.000000000000004,
+      "beta_number": 1.9999999999999973
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 8,
+      "energy_hartree": -2.241688390860194,
+      "dmrg_reported_energy_hartree": -2.245933067362488,
+      "particle_number": 4.00000000000012,
+      "alpha_number": 2.000000000000188,
+      "beta_number": 1.999999999999931
+    },
+    {
+      "bond_dimension": 4,
+      "seed": 9,
+      "energy_hartree": 0.2881869879973391,
+      "dmrg_reported_energy_hartree": -2.2444632423064563,
+      "particle_number": 8.0,
+      "alpha_number": 4.0,
+      "beta_number": 4.0
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 0,
+      "energy_hartree": -2.255962073365163,
+      "dmrg_reported_energy_hartree": -2.2559620733651657,
+      "particle_number": 4.00000000000025,
+      "alpha_number": 2.000000000000355,
+      "beta_number": 1.9999999999998956
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 1,
+      "energy_hartree": -2.2559620733653976,
+      "dmrg_reported_energy_hartree": -2.2559620733654002,
+      "particle_number": 4.000000000000036,
+      "alpha_number": 2.000000000000125,
+      "beta_number": 1.9999999999999114
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 2,
+      "energy_hartree": -2.2559620733653603,
+      "dmrg_reported_energy_hartree": -2.255962073365362,
+      "particle_number": 4.000000000000147,
+      "alpha_number": 2.000000000000169,
+      "beta_number": 1.999999999999978
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 3,
+      "energy_hartree": -2.255962073365386,
+      "dmrg_reported_energy_hartree": -2.2559620733653842,
+      "particle_number": 4.00000000000011,
+      "alpha_number": 2.000000000000071,
+      "beta_number": 2.0000000000000386
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 4,
+      "energy_hartree": -2.2559620733656027,
+      "dmrg_reported_energy_hartree": -2.2559620733656027,
+      "particle_number": 4.000000000000049,
+      "alpha_number": 2.000000000000064,
+      "beta_number": 1.9999999999999847
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 5,
+      "energy_hartree": -2.255962073365594,
+      "dmrg_reported_energy_hartree": -2.255962073365593,
+      "particle_number": 4.000000000000005,
+      "alpha_number": 2.000000000000081,
+      "beta_number": 1.9999999999999243
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 6,
+      "energy_hartree": -2.2559620733651347,
+      "dmrg_reported_energy_hartree": -2.255962073365141,
+      "particle_number": 4.000000000000154,
+      "alpha_number": 2.000000000000276,
+      "beta_number": 1.9999999999998785
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 7,
+      "energy_hartree": -2.255962073365552,
+      "dmrg_reported_energy_hartree": -2.255962073365553,
+      "particle_number": 4.000000000000057,
+      "alpha_number": 2.0000000000000444,
+      "beta_number": 2.0000000000000124
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 8,
+      "energy_hartree": -2.2559620733655006,
+      "dmrg_reported_energy_hartree": -2.255962073365506,
+      "particle_number": 4.000000000000077,
+      "alpha_number": 2.0000000000001528,
+      "beta_number": 1.9999999999999247
+    },
+    {
+      "bond_dimension": 16,
+      "seed": 9,
+      "energy_hartree": -2.2559620733654304,
+      "dmrg_reported_energy_hartree": -2.2559620733654313,
+      "particle_number": 4.000000000000137,
+      "alpha_number": 2.000000000000067,
+      "beta_number": 2.0000000000000697
+    }
+  ]
+}

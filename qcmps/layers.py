@@ -1,6 +1,7 @@
 from __future__ import annotations
 from abc import ABC, abstractmethod
 from qiskit import QuantumCircuit
+from qiskit.circuit import ParameterVector
 
 from .gates import Gate
 
@@ -8,7 +9,7 @@ class LayerType(ABC):
     def __init__(self, gate_type: type[Gate]):
         self.gate_type = gate_type
         
-    def build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         
         if len(parameters) != self.n_parameters(n_qubits):
             raise ValueError(f"Expected {self.n_parameters(n_qubits)} parameters, got {len(parameters)}.")
@@ -16,7 +17,7 @@ class LayerType(ABC):
         return self._build(n_qubits, parameters)
     
     @abstractmethod
-    def _build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def _build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         pass
         
     def n_parameters(self, n_qubits: int) -> int:
@@ -31,60 +32,68 @@ class LayerType(ABC):
     
 class EntanglingLayerType(LayerType):
     
-    def _build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def _build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         circuit = QuantumCircuit(n_qubits)
+        gates = []
         
         index = 0
         
         for qubit in range(n_qubits - 1):
-            gate_circuit = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gate = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gates.append(gate)
             index += self.gate_type.n_parameters()
             
-            circuit.append(gate_circuit, [qubit, qubit + 1])
+            circuit.append(gate, [qubit, qubit + 1])
         
-        return circuit
+        return circuit, gates
     
     def _n_parameters(self, n_qubits: int) -> int:
         return self.gate_type.n_parameters() * (n_qubits - 1)
 
 class SingleQubitLayerType(LayerType):
     
-    def _build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def _build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         circuit = QuantumCircuit(n_qubits)
+        gates = []
         
         index = 0
         
         for qubit in range(n_qubits):
-            gate_circuit = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gate = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gates.append(gate)
             index += self.gate_type.n_parameters()
             
-            circuit.append(gate_circuit, [qubit])
+            circuit.append(gate, [qubit])
         
-        return circuit
+        return circuit, gates
     
     def _n_parameters(self, n_qubits: int) -> int:
         return self.gate_type.n_parameters() * n_qubits
     
 class BrickWallLayerType(LayerType):
     
-    def _build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def _build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         circuit = QuantumCircuit(n_qubits)
+        gates = []
         
         index = 0
         
         for qubit in range(0, n_qubits - 1, 2):
-            gate_circuit = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gate = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gates.append(gate)
+            
             index += self.gate_type.n_parameters()
             
-            circuit.append(gate_circuit, [qubit, qubit + 1])
+            circuit.append(gate, [qubit, qubit + 1])
         
         for qubit in range(1, n_qubits - 1, 2):
-            gate_circuit = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gate = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gates.append(gate)
             index += self.gate_type.n_parameters()
             
-            circuit.append(gate_circuit, [qubit, qubit + 1])
+            circuit.append(gate, [qubit, qubit + 1])
         
-        return circuit
+        return circuit, gates
     
     def _n_parameters(self, n_qubits: int) -> int:
         return self.gate_type.n_parameters() * (n_qubits - 1)
@@ -108,8 +117,9 @@ class StarLayerType(LayerType):
 
         return self.target_qubits
 
-    def _build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def _build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         circuit = QuantumCircuit(n_qubits)
+        gates = []
         
         index = 0
         
@@ -117,13 +127,15 @@ class StarLayerType(LayerType):
             if qubit == self.center_qubit:
                 continue
             
-            gate_circuit = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gate = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gates.append(gate)
+            
             index += self.gate_type.n_parameters()
             
-            circuit.append(gate_circuit, [self.center_qubit, qubit])
+            circuit.append(gate, [self.center_qubit, qubit])
         
-        return circuit
-    
+        return circuit, gates
+
     def _n_parameters(self, n_qubits: int) -> int:
         return self.gate_type.n_parameters() * len(self._targets(n_qubits))
     
@@ -133,8 +145,9 @@ class LUBondConnectedLayerType(LayerType):
         super().__init__(gate_type)
         self.bond_qubits = bond_qubits
         
-    def _build(self, n_qubits: int, parameters: list[float]) -> QuantumCircuit:
+    def _build(self, n_qubits: int, parameters: ParameterVector) -> tuple[QuantumCircuit, list[Gate]]:
         circuit = QuantumCircuit(n_qubits)
+        gates = []
         
         index = 0
         
@@ -145,13 +158,14 @@ class LUBondConnectedLayerType(LayerType):
             qubit1 = self.bond_qubits[i]
             qubit2 = self.bond_qubits[i + 1]
             
-            gate_circuit = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gate = self.gate_type(parameters[index:index + self.gate_type.n_parameters()])
+            gates.append(gate)
             index += self.gate_type.n_parameters()
             
-            circuit.append(gate_circuit, [qubit1, qubit2])
+            circuit.append(gate, [qubit1, qubit2])
             
-        return circuit
-    
+        return circuit, gates
+
     def _n_parameters(self, n_qubits: int) -> int:
         if self.bond_qubits is None:
             return self.gate_type.n_parameters() * (n_qubits - 2)
